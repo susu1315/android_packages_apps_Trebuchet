@@ -510,4 +510,33 @@
     <string name="ps_add_button_label">Install</string>
     <!-- Content description for install app icon -->
     <string name="ps_add_button_content_description">Install apps to Private Space</string>
+
+    <!-- Demo Activity strings -->
+    <string name="demo_activity_title">UI Demo</string>
+    <string name="demo_title">Demo Activity</string>
+    <string name="demo_counter_format">Counter: %1$d</string>
+    <string name="demo_input_hint">Enter text to change title</string>
+    <string name="demo_increment">Increment</string>
+    <string name="demo_decrement">Decrement</string>
+    <string name="demo_reset">Reset</string>
+    <string name="demo_show_counter">Show counter</string>
+    <string name="demo_switch_label">Demo Switch</string>
+    <string name="demo_switch_on">Switch is ON</string>
+    <string name="demo_switch_off">Switch is OFF</string>
+    <string name="demo_progress_label">Progress Control</string>
+    <string name="demo_options_label">Options</string>
+    <string name="demo_option_one">Option One</string>
+    <string name="demo_option_two">Option Two</string>
+    <string name="demo_option_three">Option Three</string>
+    <string name="demo_list_label">List View</string>
+    <string name="demo_list_item_1">List Item 1</string>
+    <string name="demo_list_item_2">List Item 2</string>
+    <string name="demo_list_item_3">List Item 3</string>
+    <string name="demo_list_item_4">List Item 4</string>
+    <string name="demo_list_item_5">List Item 5</string>
+    <string name="demo_incremented">Incremented!</string>
+    <string name="demo_decremented">Decremented!</string>
+    <string name="demo_reset_toast">Reset all!</string>
+    <string name="demo_selected_format">Selected: %1$s</string>
+    <string name="demo_clicked_format">Clicked: %1$s</string>
 </resources>
